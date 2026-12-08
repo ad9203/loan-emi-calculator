@@ -1,7 +1,13 @@
 
-# Loan EMI Calculator
+# Loan EMI Calculator   [  Live Demo - https://loan-emi-calculator-mocha.vercel.app/  ]
 
-A simple and responsive Loan EMI Calculator built using React and Vite.
+Developed a responsive Loan EMI Calculator to calculate monthly instalments, total interest payable, and total repayment.
+
+Implemented interactive range sliders, controlled inputs, and form validation using React Hooks.
+
+Applied the standard EMI formula with support for zero-interest loans.
+
+Deployed the application using Vercel.
 
 ## Features
 
