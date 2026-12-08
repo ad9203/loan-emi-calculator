@@ -1,5 +1,6 @@
 
-# Loan EMI Calculator   [  Live Demo - https://loan-emi-calculator-mocha.vercel.app/  ]
+# Loan EMI Calculator   
+[  Live Demo - https://loan-emi-calculator-mocha.vercel.app/  ]
 
 Developed a responsive Loan EMI Calculator to calculate monthly instalments, total interest payable, and total repayment.
 
